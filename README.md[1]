@@ -1,4 +1,4 @@
-# NEON WAVE Multiplayer (Render)
+# NEON WAVE Mulltiplayer (Render)
 
 ## Deploy
 This project is a Node.js WebSocket server that also serves `index.html`.
